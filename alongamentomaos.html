@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprenda a fazer alongamento de mãos para relaxamento e destreza.">
+    <title>Alongamento de Mãos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(180deg, #121212 0%, #1c2526 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            padding: 2rem 1rem;
+            background: rgba(28, 37, 38, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: #00d4ff;
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            margin-top: 0.5rem;
+            font-weight: 300;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 800px;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        main img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 12px;
+            margin: 1.5rem 0;
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+            opacity: 0.9;
+        }
+
+        main p {
+            font-size: 1.1rem;
+            color: #e0e0e0;
+            font-weight: 300;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            text-align: left;
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+            color: #e0e0e0;
+            font-weight: 300;
+        }
+
+        ul li {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        a {
+            margin: 1rem 0;
+            padding: 0.8rem 2rem;
+            background: linear-gradient(45deg, #00d4ff, #0093c4);
+            color: #ffffff;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+        }
+
+        a:hover {
+            background: linear-gradient(45deg, #00b0ff, #0077b6);
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+
+        a:focus {
+            outline: 2px solid #00d4ff;
+            outline-offset: 2px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 1rem 0;
+            width: 100%;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            main img {
+                max-width: 100%;
+            }
+
+            main p, ul li {
+                font-size: 0.95rem;
+            }
+
+            a {
+                padding: 0.6rem 1.5rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🖐️ Alongamento de Mãos</h1>
+        <p>Relaxamento e destreza!</p>
+    </header>
+
+    <main>
+        <img src="data:image/jpeg;base64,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" alt="Alongamento de Mãos">
+        <p>O alongamento de mãos relaxa as articulações e melhora a destreza, sendo ideal para quem digita muito ou realiza trabalhos manuais.</p>
+        <p><strong>Como fazer:</strong></p>
+        <ul>
+            <li>Em pé ou sentado, entrelace os dedos das mãos.</li>
+            <li>Estique os braços à frente, com as palmas voltadas para fora.</li>
+            <li>Segure por 20-30 segundos, sentindo o alongamento nos dedos e pulsos.</li>
+            <li>Gire as palmas para dentro e repita o movimento.</li>
+            <li>Repita 2-3 vezes, mantendo os ombros relaxados.</li>
+        </ul>
+        <p><strong>Dica:</strong> Evite forçar os pulsos para não causar desconforto.</p>
+        <a href="./alongamentos.html" class="voltar">⬅ Voltar ao Catálogo de Alongamentos</a>
+    </main>
+
+    <footer>
+        <p>© 2025 Educação Física — Aprendendo e se movendo 💪</p>
+    </footer>
+</body>
+</html>

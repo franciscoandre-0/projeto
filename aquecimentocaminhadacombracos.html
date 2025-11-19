@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprenda a fazer caminhada com braços para aquecer todo o corpo.">
+    <title>Aquecimento: Caminhada com Braços</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(180deg, #121212 0%, #1c2526 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            padding: 2rem 1rem;
+            background: rgba(28, 37, 38, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: #00d4ff;
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            margin-top: 0.5rem;
+            font-weight: 300;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 800px;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        main img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 12px;
+            margin: 1.5rem 0;
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+            opacity: 0.9;
+        }
+
+        main p {
+            font-size: 1.1rem;
+            color: #e0e0e0;
+            font-weight: 300;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            text-align: left;
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+            color: #e0e0e0;
+            font-weight: 300;
+        }
+
+        ul li {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        a {
+            margin: 1rem 0;
+            padding: 0.8rem 2rem;
+            background: linear-gradient(45deg, #00d4ff, #0093c4);
+            color: #ffffff;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+        }
+
+        a:hover {
+            background: linear-gradient(45deg, #00b0ff, #0077b6);
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+
+        a:focus {
+            outline: 2px solid #00d4ff;
+            outline-offset: 2px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 1rem 0;
+            width: 100%;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            main img {
+                max-width: 100%;
+            }
+
+            main p, ul li {
+                font-size: 0.95rem;
+            }
+
+            a {
+                padding: 0.6rem 1.5rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🏃 Caminhada com Braços</h1>
+        <p>Aqueça com movimentos coordenados!</p>
+    </header>
+
+    <main>
+        <img src="data:image/jpeg;base64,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" alt="Caminhada com Braços">
+        <p>A caminhada com braços aquece pernas e braços, melhorando a coordenação e circulação para atividades físicas.</p>
+        <p><strong>Como fazer:</strong></p>
+        <ul>
+            <li>Comece caminhando em ritmo moderado, movendo-se para frente.</li>
+            <li>Balance os braços vigorosamente, dobrando os cotovelos a 90°.</li>
+            <li>Coordenar o braço direito com a perna esquerda, e vice-versa.</li>
+            <li>Continue por 1-2 minutos, mantendo o ritmo constante.</li>
+            <li>Mantenha o tronco reto e o olhar à frente.</li>
+        </ul>
+        <p><strong>Dica:</strong> Exagere o movimento dos braços para aumentar o aquecimento.</p>
+        <a href="./aquecimentos.html" class="voltar">⬅ Voltar ao Catálogo de Aquecimentos</a>
+    </main>
+
+    <footer>
+        <p>© 2025 Educação Física — Aprendendo e se movendo 💪</p>
+    </footer>
+</body>
+</html>

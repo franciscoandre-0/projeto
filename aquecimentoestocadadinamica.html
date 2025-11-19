@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprenda a fazer estocada dinâmica para aquecer pernas e glúteos.">
+    <title>Aquecimento: Estocada Dinâmica</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(180deg, #121212 0%, #1c2526 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            padding: 2rem 1rem;
+            background: rgba(28, 37, 38, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: #00d4ff;
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            margin-top: 0.5rem;
+            font-weight: 300;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 800px;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        main img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 12px;
+            margin: 1.5rem 0;
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+            opacity: 0.9;
+        }
+
+        main p {
+            font-size: 1.1rem;
+            color: #e0e0e0;
+            font-weight: 300;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            text-align: left;
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+            color: #e0e0e0;
+            font-weight: 300;
+        }
+
+        ul li {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        a {
+            margin: 1rem 0;
+            padding: 0.8rem 2rem;
+            background: linear-gradient(45deg, #00d4ff, #0093c4);
+            color: #ffffff;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+        }
+
+        a:hover {
+            background: linear-gradient(45deg, #00b0ff, #0077b6);
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+
+        a:focus {
+            outline: 2px solid #00d4ff;
+            outline-offset: 2px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 1rem 0;
+            width: 100%;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            main img {
+                max-width: 100%;
+            }
+
+            main p, ul li {
+                font-size: 0.95rem;
+            }
+
+            a {
+                padding: 0.6rem 1.5rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🦵 Estocada Dinâmica</h1>
+        <p>Prepare pernas e glúteos com movimento!</p>
+    </header>
+
+    <main>
+        <img src="data:image/jpeg;base64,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" alt="Estocada Dinâmica">
+        <p>A estocada dinâmica aquece pernas e glúteos, melhorando a mobilidade e força para treinos intensos.</p>
+        <p><strong>Como fazer:</strong></p>
+        <ul>
+            <li>Fique em pé com os pés na largura dos ombros.</li>
+            <li>Dê um passo à frente com a perna direita, abaixando em uma estocada.</li>
+            <li>Empurre o chão com o pé direito e retorne à posição inicial.</li>
+            <li>Repita com a perna esquerda, alternando por 30-60 segundos.</li>
+            <li>Mantenha o tronco reto e os joelhos alinhados com os pés.</li>
+        </ul>
+        <p><strong>Dica:</strong> Evite inclinar o tronco para frente para proteger a coluna.</p>
+        <a href="./aquecimentos.html" class="voltar">⬅ Voltar ao Catálogo de Aquecimentos</a>
+    </main>
+
+    <footer>
+        <p>© 2025 Educação Física — Aprendendo e se movendo 💪</p>
+    </footer>
+</body>
+</html>

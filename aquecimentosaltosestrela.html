@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprenda a fazer saltos em estrela para aquecer todo o corpo.">
+    <title>Aquecimento: Saltos em Estrela</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(180deg, #121212 0%, #1c2526 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            padding: 2rem 1rem;
+            background: rgba(28, 37, 38, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: #00d4ff;
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            margin-top: 0.5rem;
+            font-weight: 300;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 800px;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        main img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 12px;
+            margin: 1.5rem 0;
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+            opacity: 0.9;
+        }
+
+        main p {
+            font-size: 1.1rem;
+            color: #e0e0e0;
+            font-weight: 300;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            text-align: left;
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+            color: #e0e0e0;
+            font-weight: 300;
+        }
+
+        ul li {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        a {
+            margin: 1rem 0;
+            padding: 0.8rem 2rem;
+            background: linear-gradient(45deg, #00d4ff, #0093c4);
+            color: #ffffff;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+        }
+
+        a:hover {
+            background: linear-gradient(45deg, #00b0ff, #0077b6);
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+
+        a:focus {
+            outline: 2px solid #00d4ff;
+            outline-offset: 2px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 1rem 0;
+            width: 100%;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            main img {
+                max-width: 100%;
+            }
+
+            main p, ul li {
+                font-size: 0.95rem;
+            }
+
+            a {
+                padding: 0.6rem 1.5rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🏃 Saltos em Estrela</h1>
+        <p>Ative o corpo com saltos dinâmicos!</p>
+    </header>
+
+    <main>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMQEBATEBMQEhIXEA8VFRIXEg8PEg8QFRIWFhcVExUYHiggGBolGxMWITEiJSktLi4uGB8zODMtNygtLisBCgoKDg0OGxAQGy0lHyYtLS8tLS0tLS0tLS0vLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIALwBDAMBEQACEQEDEQH/xAAcAAEAAgMBAQEAAAAAAAAAAAAAAwUCBAYBBwj/xAA8EAACAQIDBAcFBwQBBQAAAAAAAQIDEQQFIRIxQVEGE2FxgZHBByJiobEjMkJy0eHwFBVSsoIkM4PC8f/EABoBAQADAQEBAAAAAAAAAAAAAAABAwQCBQb/xAAxEQEAAgICAQIDBQgDAQAAAAAAAQIDEQQSISIxE1FhBRQyQZEjQnGBobHR4RUz8fD/2gAMAwEAAhEDEQA/APuIAAAAAAAAAAAAAAAAAAAVVbNHCtsNLYuk3xV+Jmtn1fU+zRXBunaPdY0KymrrddrydvQvraLRuFFqzWdSkOkAAAAAxnNR36apeLdkRMxHumImfZp0syjKr1aTe/3uF1/GVRmib9YWThmKdpbxcqAAAAAAAAAAAAAAAAAAAAAAAAAAAAUWe4N36yK0f3uztMfIx+e0NfHyeOsrDJrdTC3xed2XYP8ArhTn/HLdLlQAAAANHOv+zLhrH/ZFOf8ABK3B+OFbkWGcp7bvaO7tk/0/Qz8em57NHJvqOroDcxAAAAAAAAAAAAAAAAAAAAAAAAAAAAMKsFKLT3NNeaImNxpMTqdqPJa7hUlTlxb8Jr9bfIx8e3W00lrz17Vi0L82sb5x7aukEaGC/p6dfq8RUnTbhGUo1HQTe07x+6m0lq1ezWpdhrudq8ltRp8d6OZvVw2Mw9R1qtJRr0nUbdVpUttdYpRV3JbN1axotG6z4VVnU+X6lw9aNSEZwalCUVKMk7qUZK6afFNMwtKQCgzfEurUVKG5SS757vJGLNfvbpDZhp0r3ld0KShGMVuSSNda6jTJadztIdIAAAAAAAAAAAAAAAAAAAAAeN23ga9DH0qknGFWlOS3xjOEmvBMaGyAAAAAHOZzTdOspLS9pL8y3+nmYM8db7huwT2pqV9haynCMlxXk+KNtLRaNwx2rNZ1L5PTyh1s7zHFV4StCpThQ24vZdoKO3C+jSUNGuMnxI5WbWOKVn391nGxbvN7R/BUdLOgcq1bEYmlVXvJz6rq5SlKcYfdi09btcuJHH5sVrWkx/NOfiTa03iX032aUakMqwcKylGcYTTjJNSilUmkmnyVkX3mJtuGasTEalcZtjerhZP33u7FzM2bJ1jUe7Rhx958+zQyHC3k6j3LRdr4v+cynj03PaV3JvqOsL42MYAAAAAAAAAAAAAAAAAAAAAB839tudUqeBeFdSUa9XYlGEVfapQmtrrX+GDtbta3NJ2uw1nttXktqHxLI8UsPisNWe3FU61KbcEtvYjJOSjdrfG638TTbcxpTWYiX6ryvMKeJo0q1GSnTqQUoy1V0+a4NbmuDRhmNTqWmJ22WyEvHUXMGnnWLn9Qaeqa5g0081wvW09PvLVdvNFOaneq3Dfpb6K3I8Xsy2Hulu7JfuZ+Pk1PWWjkU3HaEmeYK32kV+f9TrkY/wB6P5uePl/dn+TQy7C9bO34VrJ8l+pTix97aX5cnSNr/FV40KatwVox5s23tGOrDSs5LKHD0Z4io7vtlLkv5uMda2y28ttrVxV8Ono0lCKjFWSR6FYisah59pmZ3LMlAAAAAAAAAAAAAAAAAAAAAAB8dzbJZYnpDiqmIhKVGlCi6e1F9XNqlDZSb0klKU3bmM+bphiKz5l3gxd8m7e0NXpd0Gli8RKvTqwheEU4OEn70I2TTT4pJbinj8yMdOkwu5HFm9u0S6/2Q0qtLK4QqxlBqtiLQknGUYud7NPd7zk/E05bRa24ZMdZiNS7MqWPAAAD1MCkzShsT246Ju/dLf8AuYs1Ottw2Yb9q9ZQLOqlaEotRS2nF2Tu0rFccm2SsxK+/EritGvltFSxsqCnKns/dejV07HPxbY4mapjDXLaK2e0688S4N6yklZLRR7uwVvbLqZ95L464JmI9odRgsKqUVFeL/yfM9LHSKRqHmXvN53LYO3AAAAAAAAAAAAAAAAAAAAAAB5KVgKXOcNte/Farf2xXHwMufHv1Q1YMmvTKrwlB1JKK72+UeZmpTvOmm94rG3Q0aahFRW5HoVrFY1DBa02ncsyXIAAAANPN2lQqNq9o7XiinkTrHM/Jfxq9sta/NxOGxjg3pdN3tyfYeHjyzWX0ubjRkiNT5hnisftxslZPe/Q6yZu0ahXg4nS3a07dJ0MlGUZ6e9HZXg7vTyPR+z5iaz84eV9q0mt4n8pdMei8oAAAAAAAAAAAAAAAAAAAAAAjnUt3kbTpXY/HdXbTab4XtZFOXL0XYsXdUPOZ1HUilGKT2eLbutTH95teZiG2eJXHFbfPyho13SvKFk7Pho+/wAjmLzTzCfhxeYizby/O5TjFzjGz32ura24tlmHlTaIm0OORxK47zWsrw3vPAAAABDjKPWU6kP8oSj4tWOMtO9Jr84WYr/DvW/ymHzppptPRp2a5M+bmNT5fYRMTG4CEu16F4fZoOb/ABzb/wCMdF87nt/Z9OuPfzfN/a2Ttm6/KP8AboTe8wAAAAAAAAAAAAAAAAAAAABDUqcvMjaYhEQlR5xK9XujH9fUxZ59bdx41Rzf9Xs1JuOqb8+08v4vW8zHs9z7v3xVrb3hliMw2otJWvvd76E3z9o1EOcXD6W7TO2xldS8LcU/q2y3j23XTNzKTGTt83X4Ge1Tg/hS8tPQ9jFO6Q8TJGrSnO1YAAAAOSzDAwlVqPXWcno+N9Tyc2Gk3mfq9rDy8lccR9ECy+Hb5lfwKLJ5mV1eSySowS0STVuVmepx9RSIh4/JmbZJmfzWiNDOAAAAAAAAAAAAAAAAAAABBUqX3biExCMhIBR4iO3ibfFFeCSuYbx2y6+rbSeuLblcVRdOc4PfGUl5PRnkZKzW01l9JhvF8cWj84RHCxf5Jg74apU+NW7o6P8A2fkelxsf7GbfX+zxftDN+2rT5R/f/wAdBlEr0l2OS+d/U9Djz6HlZ/xtwuUgAABR9Nc+/t+Br19HNJRpp8a0/djfsT1fZFneOva0Q5vbUbfEsF7Q8bTioydKtb8VSD233yi0n5Ft+FitO9ac15eWsaTT9pWLe6GGX/Co/wD3OfuGL6/q6nm5fotfZr02rf3HYxVRzhidmCvaMaVZX6vYW5J3ce3ajyLL4a1p6Y9lVctrW3afd9yp1LdxmXzCZO5Ll6AAAAAAAAAAAAAAAAAQ1Z8EQmERCQABUYfXFS75/Sxkr/3T/Nrt/wBMfyaGc4SEq021r7t9WtdlGfkYqWyTMtfF5GSmOIiWksBT5PzZT8Ci/wC95fn/AEdBlkV/TSilZJTVu/X1N+GI+F1j6vMz2m2btP0e5JL3ZL4r+a/YnjT4mHPIjzErI0s4AAAfOfbXga9bC0OpTnCnUnUqQV3O2zsxklxS2pX778Ha7Betban3lXlraa7j2fD0zazAG9kWFq1cTQjQTdXraco77Q2JKW3J8Iq12zm9orWZn2dViZmNP1Rc85rexlYCaNXmTtGkiJQAAAAAAAAAAAAAAxqSsgNY5dAAABUUJKFTEVZ/dgqspPsTbfyizNirvJMtOW2scQ+G4f2j41OTk6NTanOVpwlJw2pOWynGUdFeyuelfhYrTv8Asw05WSsahNL2l4x7qeEX/jrP61Dj/j8P1/V199y/T9Fz7NOmVermexiam1DEU3TUbKMKdSCc4bKW6621ze0uR3fBSmPVYcVy2tfdpfWMmhbrVykl5XPN48a3DfyJ3qVkaWYAAAKTOJ/a6cIrz3+pizz623BX0OWzDojgsRPbqYeDm3q4yqUdp85KnJJvtZ3TmZq+Ilzfi4586SZh7MsuhFSVGe9J/b4i25/EasnJy0ruP7M2PBS06bOVZPQwkXHD0oU07bTV5SnbdtTk3KXizDlz3yfiltx4KY/NYdlhZXhB/DH6Gyk7rDHeNWlKdOADKMmiTSWNXnoNo0kJQAAAAAAAAAAACGu9xEphEQkAAR4mbjCTW9RbObzMVmYdUiJtES5jOMNVqYDHQopynUwtVRV7Nze1G1+dm/Mq4ni0TPt/tdyfNdQ/OsotNpppptNNNOLWjTXBo9p5TwC36H0as8wwaoRcqixFGdlwjCalJvklFM4yTEUnbqkbtD9FZfFxq211ppyvzaT+rPExRNb6+j1csxam/qtTWygAABzmNnepN/E/lp6HnZJ3aXo441SEmWUtqouS1fhu+djrDXteHOa2qrnG0tunJcbad61RsyV7VmGPHbraJc2ec9Ff5VK9KPZdfM3YJ3SGHPGry2y5SAAAGcJ27gaTpnTl6AAAAAAAAAAQV9/gRLqEZAAADV94mNpa9emoUZqOiUJfqV2rFaTEO62m14mXFZp0ewuJlt16FOc/8/ehN98otN+JnpyctI1EtN+Njt5mGnU6CYC0W8Otb7qtdbnbhIt++5oiJ2q+54pmYXXRvJ6GFnFYelCneS2mruUktbSlK7a7LnHx8mS8dpdTgpjpMxDrY0kpOSWrtd9hpisb2z7nWmRLkAAG7aiUuWbvqeW9P2XeUUNmG098v9eBtwV1XfzYs99218m8XqHP5jR2KkuT1Xj+9zz8tetnoYbdqrDJJe5Jcp/VI0cefTLPyI9SwNDOAAAACWg+BMIlMSgAAAAAAAAARV1pciUwhISAAAGFaG1GS5xa80RaNxp1WdTEuYPMek2sVG0KP5Zf7XLLRqtf4K6T6rfxSZRC9W/JN+nqdYI3fbnPOqLw3MIAAAa2Y1dmnLtWyvH9rlea3WsrcVd3hSYSltzjHhfXuWrMVK9rRDZkt1rMukPReeBCszunpCXJteevoZuTHiJaeNPmYQ5LVtKUeav4r/6zjj21bTvkV8bXJsYwAAAASUN/gTCJTkoAAAAAAAAABga042ZDpiQAAABzWLjapNfE/qebeNWmHpY53WG5mULU6P5bfJF2aNVqpwz6rJ8kh7s32peS/c740eJlxyJ8xCyNLMAAAFRndXWMeSu+97jJybeYhr49fEykyahZOb46Lu4v+cjrj0/ec8i+/SszSzAEOLo7cJR42071uOMle1dO6W622osHPZqQe73kn46Mw451aJbskbpLoz0XnAAAAAnox0JhEpCUAAAAAAAAAABjKNwIJwsQ62xIAABzeNf2lT80vqebk/FL0cf4Ybubfcpd3oi/P+GqnB+KU2SP3Jfm9Dvje0ueT+KFiaGYAAAKN0+urS5Xd3yitP53mHXxMktu/h44XcYpJJaJKyN0Rpjmd+XoQAAlR5tQ2J7S3S17pcf1MOevW22zBbtXS7i7pPmkboncMc+HoQAAMoRuySWyS5AAAAAAAAAAAAAAYumho2x6pEaTs6pDRty+YxtVqL4n89TzssavL0cU+iFjn9O0afe18l+hfyY8Qo40+ZZZBTvCf5vQnjR4lHJn1QsJQsaWfbEgAKzPMf1UEo6ye/W2zBLWXoZuTm6V1H/0NfEwRkt5/wDZ/KFX0erTqVlJK0FGSlre7evysjLxLWvk7R7Q2c7HTFj6TO7TPj+Dpz03kAAABSdJMVsOkmvce1eVr2dlb1MPMydeu/Z6HBw/Ei2p9XjUJsjzKNVbF9YpNPVXjdr5NHfGzReOqvlca2P1T+a1NbGAZRjcCeMbHTlkAAAAAAAAAAAAAAAAAAObzOn/ANTbm6fzsjBlj9p+jfin9l+qw6QR+zT5TX0ZfyY9KjjT63vR+P2T7Zv6Jeg40eg5M+tZmhnRypciNJ2hnBr+aESmJclHKsRXqS657Kb953i21yjbcu/5nkxxs+S0/EnUPctzONhpEYo3P5e8fr/p0uDwsaUVGKskj06UrSvWHjZMlslptb3lOduAAAAgxmFjVi4yV0zjJjres1ssx5LY7RavvDlK2HrYSXupySbcZJN2vwkkeTbHl48+nz8p/wAvcpkwcuPVOp/OP8OswNZ1acJuLi5K7i96Z62K83pFpjW3iZqRjvNYnevzbcaXMs0p2lSsSh6AAAAAAAAAAAAAAAAAAAHF53jpf1W1F6QlBW37Ti7u+nh4Hj8nLb4249o093iYKTx9WjzO1v0pxNqEVF2c3Gz5Ja6fLzNfNv8As9R+bF9n44nN6vaHvRLEOVFxk7uMnrzT11+Y4N5nHqfyR9o44rl7V9pheG1gAAGLgnwAxdFEaTtj1PaNG3nUvsGk7OqY0bOpfYNG3qo9o0jb10IverjRtIlbcSh6AAAAAAAAAAAAAAAAAAAADCtJqMnFXdnZc3bQid68JjW437OF/tVV3cpQ2rye9u7bu29ObPH+6ZZjczG3u/8AI4KzqsTrx/T+bdzHA1anUqTioxoQjx1f4na3YvIuy8fJea7nxEaZ8PMw44tMRO5tv/Df6MYKVKVW7Ti1C1k9LX3+ZdxMNsczufCjmcqmeK6jUxv+roTawAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMdhcl5AetAegAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//9k=" alt="Saltos em Estrela">
+        <p>Os saltos em estrela são um aquecimento completo que ativa pernas, braços e core, ideal para treinos intensos.</p>
+        <p><strong>Como fazer:</strong></p>
+        <ul>
+            <li>Fique em pé com os pés juntos e braços ao lado do corpo.</li>
+            <li>Salte, abrindo as pernas e levantando os braços lateralmente.</li>
+            <li>Retorne à posição inicial, fechando pernas e abaixando os braços.</li>
+            <li>Repita por 30-60 segundos em ritmo moderado.</li>
+            <li>Mantenha o tronco reto e aterrisse suavemente.</li>
+        </ul>
+        <p><strong>Dica:</strong> Controle o ritmo para evitar fadiga precoce.</p>
+        <a href="./aquecimentos.html" class="voltar">⬅ Voltar ao Catálogo de Aquecimentos</a>
+    </main>
+
+    <footer>
+        <p>© 2025 Educação Física — Aprendendo e se movendo 💪</p>
+    </footer>
+</body>
+</html>

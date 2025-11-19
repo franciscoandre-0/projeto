@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprenda a fazer rotação de pescoço para aquecer a região cervical.">
+    <title>Aquecimento: Rotação de Pescoço</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(180deg, #121212 0%, #1c2526 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            padding: 2rem 1rem;
+            background: rgba(28, 37, 38, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: #00d4ff;
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            margin-top: 0.5rem;
+            font-weight: 300;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 800px;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        main img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 12px;
+            margin: 1.5rem 0;
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+            opacity: 0.9;
+        }
+
+        main p {
+            font-size: 1.1rem;
+            color: #e0e0e0;
+            font-weight: 300;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            text-align: left;
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+            color: #e0e0e0;
+            font-weight: 300;
+        }
+
+        ul li {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        a {
+            margin: 1rem 0;
+            padding: 0.8rem 2rem;
+            background: linear-gradient(45deg, #00d4ff, #0093c4);
+            color: #ffffff;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+        }
+
+        a:hover {
+            background: linear-gradient(45deg, #00b0ff, #0077b6);
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+
+        a:focus {
+            outline: 2px solid #00d4ff;
+            outline-offset: 2px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 1rem 0;
+            width: 100%;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            main img {
+                max-width: 100%;
+            }
+
+            main p, ul li {
+                font-size: 0.95rem;
+            }
+
+            a {
+                padding: 0.6rem 1.5rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🧘 Rotação de Pescoço</h1>
+        <p>Relaxe e aqueça a região cervical!</p>
+    </header>
+
+    <main>
+        <img src="data:image/jpeg;base64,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" alt="Rotação de Pescoço">
+        <p>A rotação de pescoço aquece a região cervical, aliviando tensões e preparando para atividades físicas.</p>
+        <p><strong>Como fazer:</strong></p>
+        <ul>
+            <li>Fique em pé ou sentado com a coluna reta.</li>
+            <li>Gire a cabeça lentamente para a direita, olhando sobre o ombro.</li>
+            <li>Retorne ao centro e gire para a esquerda.</li>
+            <li>Repita por 30-60 segundos, fazendo 5-10 rotações por lado.</li>
+            <li>Mantenha o movimento suave e controlado.</li>
+        </ul>
+        <p><strong>Dica:</strong> Evite movimentos bruscos para não forçar o pescoço.</p>
+        <a href="./aquecimentos.html" class="voltar">⬅ Voltar ao Catálogo de Aquecimentos</a>
+    </main>
+
+    <footer>
+        <p>© 2025 Educação Física — Aprendendo e se movendo 💪</p>
+    </footer>
+</body>
+</html>

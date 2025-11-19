@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça o tênis, um esporte que combina precisão, resistência e estratégia tática.">
+    <title>Tênis - Educação Física</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(180deg, #121212 0%, #1c2526 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            padding: 2rem 1rem;
+            background: rgba(28, 37, 38, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: #00d4ff;
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            margin-top: 0.5rem;
+            font-weight: 300;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 800px;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        main img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 12px;
+            margin: 1.5rem 0;
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+            opacity: 0.9;
+        }
+
+        main p {
+            font-size: 1.1rem;
+            color: #e0e0e0;
+            font-weight: 300;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            text-align: left;
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+            color: #e0e0e0;
+            font-weight: 300;
+        }
+
+        ul li {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        a.voltar {
+            margin: 2rem 0;
+            padding: 0.8rem 2rem;
+            background: linear-gradient(45deg, #00d4ff, #0093c4);
+            color: #ffffff;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+        }
+
+        a.voltar:hover {
+            background: linear-gradient(45deg, #00b0ff, #0077b6);
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+
+        a.voltar:focus {
+            outline: 2px solid #00d4ff;
+            outline-offset: 2px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 1rem 0;
+            width: 100%;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            main img {
+                max-width: 100%;
+            }
+
+            main p, ul li {
+                font-size: 0.95rem;
+            }
+
+            a.voltar {
+                padding: 0.6rem 1.5rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎾 Tênis</h1>
+        <p>Precisão, resistência e estratégia em cada golpe!</p>
+    </header>
+
+    <main>
+        <img src="data:image/jpeg;base64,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" alt="Jogador de tênis acertando a bola na quadra">
+        <p>O tênis é um esporte dinâmico que combina habilidade técnica, resistência física e estratégia mental. Jogado em quadras de diferentes superfícies, é perfeito para quem busca desafios individuais ou em duplas.</p>
+        <p>Benefícios incríveis do tênis:</p>
+        <ul>
+            <li><strong>Coordenação motora</strong>: Melhora reflexos e precisão nos movimentos.</li>
+            <li><strong>Condicionamento físico</strong>: Desenvolve resistência e agilidade com rallies intensos.</li>
+            <li><strong>Estratégia mental</strong>: Exige planejamento tático para superar o adversário.</li>
+            <li><strong>Força total</strong>: Fortalece braços, pernas e core em cada golpe.</li>
+            <li><strong>Socialização</strong>: Ideal para jogos em duplas, promovendo interação.</li>
+        </ul>
+        <p>Curiosidade: O jogo mais longo da história do tênis durou 11 horas e 5 minutos, entre John Isner e Nicolas Mahut, em Wimbledon 2010!</p>
+        <a href="./catalogo.html" class="voltar">⬅ Voltar ao Catálogo</a>
+    </main>
+
+    <footer>
+        <p>© 2025 Educação Física — Aprendendo e se movendo 💪</p>
+    </footer>
+</body>
+</html>

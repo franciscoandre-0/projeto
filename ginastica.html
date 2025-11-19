@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça a ginástica, um esporte que combina flexibilidade, equilíbrio e força acrobática.">
+    <title>Ginástica - Educação Física</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(180deg, #121212 0%, #1c2526 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            padding: 2rem 1rem;
+            background: rgba(28, 37, 38, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: #00d4ff;
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            margin-top: 0.5rem;
+            font-weight: 300;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 800px;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        main img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 12px;
+            margin: 1.5rem 0;
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+            opacity: 0.9;
+        }
+
+        main p {
+            font-size: 1.1rem;
+            color: #e0e0e0;
+            font-weight: 300;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            text-align: left;
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+            color: #e0e0e0;
+            font-weight: 300;
+        }
+
+        ul li {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        a.voltar {
+            margin: 2rem 0;
+            padding: 0.8rem 2rem;
+            background: linear-gradient(45deg, #00d4ff, #0093c4);
+            color: #ffffff;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+        }
+
+        a.voltar:hover {
+            background: linear-gradient(45deg, #00b0ff, #0077b6);
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+
+        a.voltar:focus {
+            outline: 2px solid #00d4ff;
+            outline-offset: 2px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 1rem 0;
+            width: 100%;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            main img {
+                max-width: 100%;
+            }
+
+            main p, ul li {
+                font-size: 0.95rem;
+            }
+
+            a.voltar {
+                padding: 0.6rem 1.5rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🤸‍♀️ Ginástica</h1>
+        <p>Flexibilidade, equilíbrio e força em movimentos acrobáticos!</p>
+    </header>
+
+    <main>
+        <img src="data:image/jpeg;base64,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" alt="Ginasta executando salto em aparelho">
+        <p>A ginástica é um esporte que combina arte e atletismo, exigindo controle corporal, força e graça. Seja na ginástica artística, rítmica ou acrobática, é uma celebração do movimento humano.</p>
+        <p>Benefícios incríveis da ginástica:</p>
+        <ul>
+            <li><strong>Flexibilidade</strong>: Melhora a mobilidade e previne lesões.</li>
+            <li><strong>Força muscular</strong>: Fortalece todo o corpo, especialmente o core.</li>
+            <li><strong>Equilíbrio</strong>: Desenvolve coordenação e estabilidade.</li>
+            <li><strong>Disciplina mental</strong>: Exige foco e determinação para executar rotinas complexas.</li>
+            <li><strong>Expressão artística</strong>: Combina movimentos com música em modalidades rítmicas.</li>
+        </ul>
+        <p>Curiosidade: A ginasta Simone Biles é a atleta mais condecorada da história, com 37 medalhas em Mundiais e Olimpíadas!</p>
+        <a href="./catalogo.html" class="voltar">⬅ Voltar ao Catálogo</a>
+    </main>
+
+    <footer>
+        <p>© 2025 Educação Física — Aprendendo e se movendo 💪</p>
+    </footer>
+</body>
+</html>

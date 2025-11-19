@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore alongamentos para melhorar sua flexibilidade e bem-estar.">
+    <title>Catálogo de Alongamentos</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(180deg, #121212 0%, #1c2526 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            padding: 2rem 1rem;
+            background: rgba(28,37,38,0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+
+        h1 { font-size: 3rem; font-weight: 600; color: #00d4ff; text-shadow: 0 0 10px rgba(0,212,255,0.5); }
+        header p { font-size: 1.2rem; color: #e0e0e0; margin-top: .5rem; font-weight: 300; }
+
+        .catalogo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            width: 100%;
+            max-width: 1200px;
+            margin: 2rem 0;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            transition: all .3s ease;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 20px rgba(0,212,255,0.5);
+            background: rgba(255,255,255,0.15);
+        }
+
+        .card:focus { outline: 2px solid #00d4ff; outline-offset: 2px; }
+
+        .card img { width: 100%; height: 160px; object-fit: cover; opacity: .9; filter: brightness(.8); }
+
+        .card-content { padding: 1rem; text-align: center; }
+        .card h2 { font-size: 1.4rem; font-weight: 500; color: #fff; margin-bottom: .5rem; }
+        .card p { font-size: .95rem; color: #e0e0e0; font-weight: 300; line-height: 1.4; }
+
+        a.voltar {
+            margin: 2rem 0;
+            padding: .8rem 2rem;
+            background: linear-gradient(45deg, #00d4ff, #0093c4);
+            color: #fff;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all .3s ease;
+            box-shadow: 0 0 10px rgba(0,212,255,.3);
+        }
+
+        a.voltar:hover {
+            background: linear-gradient(45deg, #00b0ff, #0077b6);
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(0,212,255,.5);
+        }
+
+        a.voltar:focus { outline: 2px solid #00d4ff; outline-offset: 2px; }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            header p { font-size: 1rem; }
+            .catalogo { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; }
+            .card img { height: 120px; }
+            .card h2 { font-size: 1.2rem; }
+            .card p { font-size: .85rem; }
+            a.voltar { padding: .6rem 1.5rem; font-size: .9rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🧘 Catálogo de Alongamentos</h1>
+        <p>Clique nos cards e aprenda a melhorar sua flexibilidade!</p>
+    </header>
+
+    <section class="catalogo">
+        <a href="alongamentospernas.html" class="card">
+            <img src="https://imagens.ne10.uol.com.br/veiculos/_midias/jpg/2024/06/11/806x444/1_mulher_em_roupas_esportivas_se_exercitando_em_casa_23_2148995583-27267906.jpg?666846c807179" alt="Alongamento de Pernas">
+            <div class="card-content"><h2>🦵 Pernas</h2><p>Flexibilidade e força!</p></div>
+        </a>
+
+        <a href="alongamentosombros.html" class="card">
+            <img src="https://clinimedsaudeocupacional.com.br/wp-content/uploads/2024/12/alongamento-para-os-ombros.jpg" alt="Alongamento de Ombros">
+            <div class="card-content"><h2>💪 Ombros</h2><p>Alivia tensões!</p></div>
+        </a>
+
+        <a href="alongamentopescoco.html" class="card">
+            <img src="https://totalpass.com/wp-content/uploads/2023/12/alongamento-para-pescoco-exercicio.jpg" alt="Alongamento de Pescoço">
+            <div class="card-content"><h2>🧘 Pescoço</h2><p>Relaxamento total!</p></div>
+        </a>
+
+        <a href="alongamentocostas.html" class="card">
+            <img src="https://img.freepik.com/fotos-premium/costas-de-praia-ou-homem-de-alongamento-com-aptidao-para-a-flexibilidade-do-corpo-saude-ou-bem-estar-na-pratica-de-corrida-atleta-do-mar-e-pessoa-desportiva-pronta-para-treino-de-treino-ou-exercicio-aquecimento-para-mobilidade_590464-358329.jpg?semt=ais_hybrid&w=740&q=80" alt="Alongamento de Costas">
+            <div class="card-content"><h2>🪱 Costas</h2><p>Melhora a postura!</p></div>
+        </a>
+
+        <a href="alongamentobracos.html" class="card">
+            <img src="data:image/jpeg;base64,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" alt="Alongamento de Braços">
+            <div class="card-content"><h2>💪 Braços</h2><p>Mobilidade e alívio!</p></div>
+        </a>
+
+        <a href="alongamentoquadril.html" class="card">
+            <img src="https://sportlife.com.br/wp-content/uploads/2016/03/flexora-quadril-passo-1.jpg" alt="Alongamento de Quadril">
+            <div class="card-content"><h2>🦵 Quadril</h2><p>Estabilidade e flexibilidade!</p></div>
+        </a>
+
+        <a href="alongamentotornovelo.html" class="card">
+            <img src="https://rosangelafedato.com.br/wp-content/uploads/2025/05/alongamento-de-pe-e-tornozelo-768x512.jpg" alt="Alongamento de Tornozelo">
+            <div class="card-content"><h2>🦶 Tornozelo</h2><p>Mobilidade para os pés!</p></div>
+        </a>
+
+        <a href="alongamentopanturrilha.html" class="card">
+            <img src="https://cdn.atletis.com.br/atletis-website/base/b42/3a7/119/alongamento-panturrilha.jpg" alt="Alongamento de Panturrilha">
+            <div class="card-content"><h2>🦵 Panturrilha</h2><p>Alívio e força!</p></div>
+        </a>
+
+        <a href="alongamentocoxas.html" class="card">
+            <img src="https://sportlife.com.br/wp-content/uploads/2016/02/exercicio-forma-certa.jpg" alt="Alongamento de Coxas">
+            <div class="card-content"><h2>🦵 Coxas</h2><p>Flexibilidade muscular!</p></div>
+        </a>
+
+        <a href="alongamentogluteos.html" class="card">
+            <img src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/091009-glute-stretch-7-1571435884.jpg?resize=768:*" alt="Alongamento de Glúteos">
+            <div class="card-content"><h2>🦵 Glúteos</h2><p>Conforto e mobilidade!</p></div>
+        </a>
+
+        <a href="alongamentolombar.html" class="card">
+            <img src="https://drvagnerdepaiva.com.br/wp-content/webp-express/webp-images/uploads/2022/01/A-importancia-do-alongamento-1024x683.jpg.webp" alt="Alongamento de Lombar">
+            <div class="card-content"><h2>🪱 Lombar</h2><p>Alívio nas costas!</p></div>
+        </a>
+
+        <a href="alongamentopeito.html" class="card">
+            <img src="https://blog.maxtitanium.com.br/wp-content/uploads/2023/09/alongamento-3-14092023.jpg" alt="Alongamento de Peito">
+            <div class="card-content"><h2>💪 Peito</h2><p>Postura e respiração!</p></div>
+        </a>
+
+        <a href="alongamentotriceps.html" class="card">
+            <img src="https://www.feitodeiridium.com.br/wp-content/uploads/2017/10/alongamento-triceps.jpg" alt="Alongamento de Tríceps">
+            <div class="card-content"><h2>💪 Tríceps</h2><p>Flexibilidade nos braços!</p></div>
+        </a>
+
+        <a href="alongamentobiceps.html" class="card">
+            <img src="https://i1.ytimg.com/vi/O2Z-uNsbTT0/mqdefault.jpg" alt="Alongamento de Bíceps">
+            <div class="card-content"><h2>💪 Bíceps</h2><p>Alívio muscular!</p></div>
+        </a>
+
+        <a href="alongamentoantebraco.html" class="card">
+            <img src="https://www.treinoemfoco.com.br/wp-content/uploads/2016/10/treino_em_foco_extens%C3%A3o_do_punho_musuclatura_antebra%C3%A7o_alongamento.jpg" alt="Alongamento de Antebraço">
+            <div class="card-content"><h2>💪 Antebraço</h2><p>Mobilidade nas mãos!</p></div>
+        </a>
+
+        <a href="alongamentomaos.html" class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQezf0KK2ng43LjAo_XXdbzTRMBhpwmK0n-zg&s" alt="Alongamento de Mãos">
+            <div class="card-content"><h2>🖐️ Mãos</h2><p>Relaxamento e destreza!</p></div>
+        </a>
+
+        <a href="alongamentoabdomen.html" class="card">
+            <img src="https://vitat.com.br/wp-content/uploads/2020/01/yoga-pose-g9tdlf4-1024x683.jpg" alt="Alongamento de Abdômen">
+            <div class="card-content"><h2>🪱 Abdômen</h2><p>Fortalece o core!</p></div>
+        </a>
+
+        <a href="alongamentolateral.html" class="card">
+            <img src="https://www.clinicamestieri.com.br/wp-content/uploads/2016/04/alongamento-dia-a-dia-1.jpg" alt="Alongamento Lateral do Corpo">
+            <div class="card-content"><h2>🧘 Lateral do Corpo</h2><p>Flexibilidade total!</p></div>
+        </a>
+
+        <a href="alongamentoisquiotibiais.html" class="card">
+            <img src="https://static.movimente.me/media/imgs/exercises/alongamento_dinamico_dos_isquiotibiais_daqb.webp" alt="Alongamento de Isquiotibiais">
+            <div class="card-content"><h2>🦵 Isquiotibiais</h2><p>Mobilidade nas pernas!</p></div>
+        </a>
+
+        <a href="alongamentoadutores.html" class="card">
+            <img src="data:image/jpeg;base64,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" alt="Alongamento de Adutores">
+            <div class="card-content"><h2>🦵 Adutores</h2><p>Flexibilidade interna!</p></div>
+        </a>
+    </section>
+
+    <a href="./index.html" class="voltar">⬅ Voltar à página inicial</a>
+</body>
+</html>

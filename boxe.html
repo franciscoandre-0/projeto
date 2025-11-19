@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça o boxe, um esporte de combate que desenvolve reflexos, força e disciplina mental.">
+    <title>Boxe - Educação Física</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(180deg, #121212 0%, #1c2526 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            padding: 2rem 1rem;
+            background: rgba(28, 37, 38, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: #00d4ff;
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            margin-top: 0.5rem;
+            font-weight: 300;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 800px;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        main img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 12px;
+            margin: 1.5rem 0;
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+            opacity: 0.9;
+        }
+
+        main p {
+            font-size: 1.1rem;
+            color: #e0e0e0;
+            font-weight: 300;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            text-align: left;
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+            color: #e0e0e0;
+            font-weight: 300;
+        }
+
+        ul li {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        a.voltar {
+            margin: 2rem 0;
+            padding: 0.8rem 2rem;
+            background: linear-gradient(45deg, #00d4ff, #0093c4);
+            color: #ffffff;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+        }
+
+        a.voltar:hover {
+            background: linear-gradient(45deg, #00b0ff, #0077b6);
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+
+        a.voltar:focus {
+            outline: 2px solid #00d4ff;
+            outline-offset: 2px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 1rem 0;
+            width: 100%;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #b0b0b0;
+            font-size: 0.9rem;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            main img {
+                max-width: 100%;
+            }
+
+            main p, ul li {
+                font-size: 0.95rem;
+            }
+
+            a.voltar {
+                padding: 0.6rem 1.5rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🥊 Boxe</h1>
+        <p>Força, reflexos e disciplina em cada golpe!</p>
+    </header>
+
+    <main>
+        <img src="data:image/jpeg;base64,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" alt="Boxeador treinando socos no saco de pancada">
+        <p>O boxe é um esporte de combate que combina técnica, força e estratégia. Mais do que apenas socos, ele exige reflexos rápidos, resistência física e controle mental para superar adversários no ringue.</p>
+        <p>Benefícios incríveis do boxe:</p>
+        <ul>
+            <li><strong>Reflexos rápidos</strong>: Melhora a velocidade de reação e coordenação.</li>
+            <li><strong>Força muscular</strong>: Fortalece braços, ombros e core com golpes poderosos.</li>
+            <li><strong>Resistência cardiovascular</strong>: Treinos intensos aumentam a capacidade pulmonar.</li>
+            <li><strong>Disciplina mental</strong>: Exige foco e autocontrole para estratégias de luta.</li>
+            <li><strong>Confiança</strong>: Desenvolve autoestima e resiliência em desafios.</li>
+        </ul>
+        <p>Curiosidade: Muhammad Ali, um dos maiores boxeadores da história, venceu 56 de suas 61 lutas, com 37 nocautes!</p>
+        <a href="./catalogo.html" class="voltar">⬅ Voltar ao Catálogo</a>
+    </main>
+
+    <footer>
+        <p>© 2025 Educação Física — Aprendendo e se movendo 💪</p>
+    </footer>
+</body>
+</html>
